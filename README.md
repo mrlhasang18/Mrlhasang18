@@ -4,6 +4,10 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Lhasang+Lama!;" />
 </h1>
 
+<div align="center">
+  <img height="200" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+</div>
+
 <h3 align="center">Machine Learning and Artificial Intelligence Enthusiast.</h3>
 
 - 🌱 I’m currently learning **Machine Learning with Python and Sickit-Learn**
