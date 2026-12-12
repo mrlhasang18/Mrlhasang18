@@ -1,22 +1,22 @@
 
-[![](https://visitcount.itsvg.in/api?id=mrlhasang18&icon=0&color=6)](https://visitcount.itsvg.in)
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Lhasang+Lama!;" />
-</h1>
 
 <div align="center">
   <img height="200" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
 </div>
 
-<h3 align="center">Machine Learning and Artificial Intelligence Enthusiast.</h3>
+[![](https://visitcount.itsvg.in/api?id=mrlhasang18&icon=0&color=6)](https://visitcount.itsvg.in)
+<h1 align="center">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Lhasang+T.+Lama !;" />
+</h1>
 
-- 🌱 I’m currently learning **Machine Learning with Python and Sickit-Learn**
 
-- 👯 I’m looking to collaborate on **Machine Learning and Frontend Projects**
+- 🌱 I’m currently exploring **Agentic AI Systems.**
 
-- 💬 Ask me about **Frontend and Machine Learning**
+- 👯 I’m looking to collaborate on **AI / ML Projects and Research.**
 
-- 📫 How to reach me **lamalhasang256@gmail.com**
+- 💬 Ask me about **AI Based systems and products.**
+
+- 📫 How to reach me **hi@lhasanglama.com.np**
 
 
 ## 🌐 Socials:
@@ -29,18 +29,27 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=mrlhasang18&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=mrlhasang18&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mrlhasang18&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=mrlhasang18&limit=5&theme=radical&combine_all_yearly_contributions=true)
 
 
 
-
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="github contribution grid snake animation"
+    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
+  />
+</picture>
 
 
 
